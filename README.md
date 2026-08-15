@@ -1,3 +1,6 @@
+
+</think>
+
 # django-nanoid
 [A tiny, secure, URL-friendly, unique string ID generator for Python.](https://github.com/puyuan/py-nanoid) support in [Django](https://www.djangoproject.com/).
 
@@ -23,7 +26,7 @@ To install nanoid from source:
 
 ### Usage
 
-Adding a NANOID field to your Django models is straightforward, default length is 21. Can adjust the length using max_length
+Adding a NANOID field to your Django models is straightforward, default length is 21. You can adjust the length using the `size` parameter.
 
 ```python
 from django.db import models
